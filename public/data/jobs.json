@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-04T14:52:23+00:00",
+  "checked_at": "2026-12-05T15:39:04+00:00",
   "timezone": "Europe/Bucharest",
   "sources": [
     {
@@ -43,14 +43,6 @@
       "error": "Page inaccessible or unsupported"
     },
     {
-      "company": "Push Gaming",
-      "type": "career-page",
-      "ok": true,
-      "matches": 0,
-      "coverage": "HTML/job structured data where publicly available",
-      "error": ""
-    },
-    {
       "company": "Hacksaw Gaming",
       "type": "career-page",
       "ok": true,
@@ -59,15 +51,7 @@
       "error": ""
     },
     {
-      "company": "Booming Games",
-      "type": "career-page",
-      "ok": true,
-      "matches": 1,
-      "coverage": "HTML/job structured data where publicly available",
-      "error": ""
-    },
-    {
-      "company": "Bragg Gaming",
+      "company": "Push Gaming",
       "type": "career-page",
       "ok": true,
       "matches": 0,
@@ -95,6 +79,22 @@
       "type": "career-page",
       "ok": true,
       "matches": 1,
+      "coverage": "HTML/job structured data where publicly available",
+      "error": ""
+    },
+    {
+      "company": "Booming Games",
+      "type": "career-page",
+      "ok": true,
+      "matches": 1,
+      "coverage": "HTML/job structured data where publicly available",
+      "error": ""
+    },
+    {
+      "company": "Bragg Gaming",
+      "type": "career-page",
+      "ok": true,
+      "matches": 0,
       "coverage": "HTML/job structured data where publicly available",
       "error": ""
     },
@@ -139,14 +139,6 @@
       "error": ""
     },
     {
-      "company": "EveryMatrix",
-      "type": "career-page",
-      "ok": true,
-      "matches": 0,
-      "coverage": "HTML/job structured data where publicly available",
-      "error": ""
-    },
-    {
       "company": "Blueprint Gaming",
       "type": "career-page",
       "ok": true,
@@ -163,14 +155,6 @@
       "error": ""
     },
     {
-      "company": "Entain",
-      "type": "career-page",
-      "ok": true,
-      "matches": 0,
-      "coverage": "HTML/job structured data where publicly available",
-      "error": ""
-    },
-    {
       "company": "Wazdan",
       "type": "career-page",
       "ok": true,
@@ -179,7 +163,15 @@
       "error": ""
     },
     {
-      "company": "Kaizen Gaming",
+      "company": "Entain",
+      "type": "career-page",
+      "ok": true,
+      "matches": 0,
+      "coverage": "HTML/job structured data where publicly available",
+      "error": ""
+    },
+    {
+      "company": "LeoVegas",
       "type": "career-page",
       "ok": true,
       "matches": 0,
@@ -195,15 +187,7 @@
       "error": ""
     },
     {
-      "company": "ARRISE",
-      "type": "career-page",
-      "ok": true,
-      "matches": 5,
-      "coverage": "HTML/job structured data where publicly available",
-      "error": ""
-    },
-    {
-      "company": "LeoVegas",
+      "company": "Gamdom",
       "type": "career-page",
       "ok": true,
       "matches": 0,
@@ -219,7 +203,23 @@
       "error": ""
     },
     {
-      "company": "Gamdom",
+      "company": "ARRISE",
+      "type": "career-page",
+      "ok": true,
+      "matches": 2,
+      "coverage": "HTML/job structured data where publicly available",
+      "error": ""
+    },
+    {
+      "company": "EveryMatrix",
+      "type": "career-page",
+      "ok": true,
+      "matches": 0,
+      "coverage": "HTML/job structured data where publicly available",
+      "error": ""
+    },
+    {
+      "company": "Kaizen Gaming",
       "type": "career-page",
       "ok": true,
       "matches": 0,
@@ -286,7 +286,7 @@
       "fit": "Unrated",
       "url": "https://careers.relax-gaming.com/jobs/6871132-senior-game-product-owner",
       "notes": "Found on public careers page; title/link extracted automatically. Posting and eligibility NOT independently verified.",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "verified": false,
       "liveFeed": true,
       "sourceKind": "careers-discovery",
@@ -309,7 +309,7 @@
       "fit": "Unrated",
       "url": "https://arrise.com/job/job-project-manager-7840/",
       "notes": "Found on public careers page; title/link extracted automatically. Posting and eligibility NOT independently verified.",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "verified": false,
       "liveFeed": true,
       "sourceKind": "careers-discovery",
@@ -332,7 +332,7 @@
       "fit": "Unrated",
       "url": "https://arrise.com/job/job-senior-business-insights-manager-7757/",
       "notes": "Found on public careers page; title/link extracted automatically. Posting and eligibility NOT independently verified.",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "verified": false,
       "liveFeed": true,
       "sourceKind": "careers-discovery",
@@ -342,75 +342,6 @@
       "saved": false,
       "firstSeen": "2026-12-03",
       "added": "2026-12-03"
-    },
-    {
-      "id": "careers-0f69f126e3a2fb0d",
-      "company": "ARRISE",
-      "title": "New Product Game Designer United States Remote English United States Remote",
-      "category": "production",
-      "location": "Location not specified",
-      "mode": "unknown",
-      "region": "unclear",
-      "eligibility": "Location and Romania eligibility not verified; open employer page and confirm.",
-      "fit": "Unrated",
-      "url": "https://arrise.com/job/job-game-designer-7760/",
-      "notes": "Found on public careers page; title/link extracted automatically. Posting and eligibility NOT independently verified.",
-      "checked": "2026-12-04",
-      "verified": false,
-      "liveFeed": true,
-      "sourceKind": "careers-discovery",
-      "source": "company-careers",
-      "datePosted": "",
-      "status": "not-started",
-      "saved": false,
-      "firstSeen": "2026-12-02",
-      "added": "2026-12-02"
-    },
-    {
-      "id": "careers-a3791a785b362095",
-      "company": "ARRISE",
-      "title": "New Product Graphic Design Team Manager Riga, Latvia Hybrid English Riga, Latvia Hybrid",
-      "category": "production",
-      "location": "Location not specified",
-      "mode": "unknown",
-      "region": "unclear",
-      "eligibility": "Location and Romania eligibility not verified; open employer page and confirm.",
-      "fit": "Unrated",
-      "url": "https://arrise.com/job/job-graphic-design-team-manager-7706/",
-      "notes": "Found on public careers page; title/link extracted automatically. Posting and eligibility NOT independently verified.",
-      "checked": "2026-12-04",
-      "verified": false,
-      "liveFeed": true,
-      "sourceKind": "careers-discovery",
-      "source": "company-careers",
-      "datePosted": "",
-      "status": "not-started",
-      "saved": false,
-      "firstSeen": "2026-12-02",
-      "added": "2026-12-02"
-    },
-    {
-      "id": "careers-e57826e8527debbc",
-      "company": "ARRISE",
-      "title": "New Product Graphic Designer Malta Remote English Malta Remote",
-      "category": "production",
-      "location": "Location not specified",
-      "mode": "unknown",
-      "region": "unclear",
-      "eligibility": "Location and Romania eligibility not verified; open employer page and confirm.",
-      "fit": "Unrated",
-      "url": "https://arrise.com/job/job-graphic-designer-7404/",
-      "notes": "Found on public careers page; title/link extracted automatically. Posting and eligibility NOT independently verified.",
-      "checked": "2026-12-04",
-      "verified": false,
-      "liveFeed": true,
-      "sourceKind": "careers-discovery",
-      "source": "company-careers",
-      "datePosted": "",
-      "status": "not-started",
-      "saved": false,
-      "firstSeen": "2026-12-02",
-      "added": "2026-12-02"
     },
     {
       "id": "feed-greenhouse-betsson-8378704",
@@ -424,7 +355,7 @@
       "fit": "Strong",
       "url": "https://job-boards.greenhouse.io/betsson/jobs/8378704",
       "notes": "Automatic discovery from published employer job board. Check full requirements and country eligibility.",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "verified": false,
       "liveFeed": true,
       "sourceKind": "automatic",
@@ -447,7 +378,7 @@
       "fit": "Relevant",
       "url": "https://jobs.smartrecruiters.com/Playtech/744000131420459",
       "notes": "Automatic discovery from published employer job board. Check full requirements and country eligibility.",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "verified": false,
       "liveFeed": true,
       "sourceKind": "automatic",
@@ -470,7 +401,7 @@
       "fit": "Relevant",
       "url": "https://jobs.smartrecruiters.com/Playtech/744000127391480",
       "notes": "Automatic discovery from published employer job board. Check full requirements and country eligibility.",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "verified": false,
       "liveFeed": true,
       "sourceKind": "automatic",
@@ -493,7 +424,7 @@
       "fit": "Relevant",
       "url": "https://jobs.smartrecruiters.com/Playtech/744000142580249",
       "notes": "Automatic discovery from published employer job board. Check full requirements and country eligibility.",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "verified": false,
       "liveFeed": true,
       "sourceKind": "automatic",
@@ -516,7 +447,7 @@
       "fit": "Strong",
       "url": "https://jobs.smartrecruiters.com/Playtech/744000159877049",
       "notes": "Automatic discovery from published employer job board. Check full requirements and country eligibility.",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "verified": false,
       "liveFeed": true,
       "sourceKind": "automatic",
@@ -539,7 +470,7 @@
       "fit": "Unrated",
       "url": "https://kendoo.peopleforce.io/careers/v/247471-game-designer",
       "notes": "Found on public careers page; title/link extracted automatically. Posting and eligibility NOT independently verified.",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "verified": false,
       "liveFeed": true,
       "sourceKind": "careers-discovery",
@@ -562,7 +493,7 @@
       "fit": "Unrated",
       "url": "https://kendoo.peopleforce.io/careers/v/201172-project-manager",
       "notes": "Found on public careers page; title/link extracted automatically. Posting and eligibility NOT independently verified.",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "verified": false,
       "liveFeed": true,
       "sourceKind": "careers-discovery",
@@ -585,7 +516,7 @@
       "fit": "Unrated",
       "url": "https://booming-games.jobs.personio.com/job/2311650?language=en",
       "notes": "Found on public careers page; title/link extracted automatically. Posting and eligibility NOT independently verified.",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "verified": false,
       "liveFeed": true,
       "sourceKind": "careers-discovery",
@@ -608,7 +539,7 @@
       "fit": "Relevant",
       "url": "https://jobs.smartrecruiters.com/Playtech/744000157480539",
       "notes": "Automatic discovery from published employer job board. Check full requirements and country eligibility.",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "verified": false,
       "liveFeed": true,
       "sourceKind": "automatic",
@@ -631,7 +562,7 @@
       "fit": "Strong",
       "url": "https://jobs.smartrecruiters.com/Playtech/744000155730880",
       "notes": "Automatic discovery from published employer job board. Check full requirements and country eligibility.",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "verified": false,
       "liveFeed": true,
       "sourceKind": "automatic",
@@ -654,7 +585,7 @@
       "fit": "Relevant",
       "url": "https://jobs.lever.co/oddin/49238ee3-04ab-4f8c-bb8d-59d4edb18a45",
       "notes": "Automatic discovery from published employer job board. Check full requirements and country eligibility.",
-      "checked": "2026-12-04",
+      "checked": "2026-12-05",
       "verified": false,
       "liveFeed": true,
       "sourceKind": "automatic",
