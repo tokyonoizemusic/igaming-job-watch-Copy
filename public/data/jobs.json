@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-16T02:20:52+00:00",
+  "checked_at": "2026-12-16T17:15:24+00:00",
   "timezone": "Europe/Bucharest",
   "sources": [
     {
@@ -27,6 +27,14 @@
       "matches": 0
     },
     {
+      "company": "Games Global",
+      "type": "career-page",
+      "ok": false,
+      "matches": 0,
+      "coverage": "HTML/job structured data where publicly available",
+      "error": "Page inaccessible or unsupported"
+    },
+    {
       "company": "Playson",
       "type": "career-page",
       "ok": false,
@@ -43,22 +51,6 @@
       "error": "Page inaccessible or unsupported"
     },
     {
-      "company": "Games Global",
-      "type": "career-page",
-      "ok": false,
-      "matches": 0,
-      "coverage": "HTML/job structured data where publicly available",
-      "error": "Page inaccessible or unsupported"
-    },
-    {
-      "company": "Hacksaw Gaming",
-      "type": "career-page",
-      "ok": true,
-      "matches": 0,
-      "coverage": "HTML/job structured data where publicly available",
-      "error": ""
-    },
-    {
       "company": "Push Gaming",
       "type": "career-page",
       "ok": true,
@@ -67,23 +59,7 @@
       "error": ""
     },
     {
-      "company": "Booming Games",
-      "type": "career-page",
-      "ok": true,
-      "matches": 0,
-      "coverage": "HTML/job structured data where publicly available",
-      "error": ""
-    },
-    {
-      "company": "RubyPlay",
-      "type": "career-page",
-      "ok": true,
-      "matches": 0,
-      "coverage": "HTML/job structured data where publicly available",
-      "error": ""
-    },
-    {
-      "company": "Greentube",
+      "company": "Hacksaw Gaming",
       "type": "career-page",
       "ok": true,
       "matches": 0,
@@ -99,7 +75,7 @@
       "error": ""
     },
     {
-      "company": "Play'n GO",
+      "company": "Booming Games",
       "type": "career-page",
       "ok": true,
       "matches": 0,
@@ -115,39 +91,39 @@
       "error": ""
     },
     {
+      "company": "RubyPlay",
+      "type": "career-page",
+      "ok": true,
+      "matches": 0,
+      "coverage": "HTML/job structured data where publicly available",
+      "error": ""
+    },
+    {
+      "company": "Play'n GO",
+      "type": "career-page",
+      "ok": true,
+      "matches": 0,
+      "coverage": "HTML/job structured data where publicly available",
+      "error": ""
+    },
+    {
+      "company": "Yggdrasil",
+      "type": "career-page",
+      "ok": true,
+      "matches": 0,
+      "coverage": "HTML/job structured data where publicly available",
+      "error": ""
+    },
+    {
+      "company": "Greentube",
+      "type": "career-page",
+      "ok": true,
+      "matches": 0,
+      "coverage": "HTML/job structured data where publicly available",
+      "error": ""
+    },
+    {
       "company": "Thunderkick",
-      "type": "career-page",
-      "ok": true,
-      "matches": 0,
-      "coverage": "HTML/job structured data where publicly available",
-      "error": ""
-    },
-    {
-      "company": "ELK Studios",
-      "type": "career-page",
-      "ok": true,
-      "matches": 0,
-      "coverage": "HTML/job structured data where publicly available",
-      "error": ""
-    },
-    {
-      "company": "Quickspin",
-      "type": "career-page",
-      "ok": true,
-      "matches": 0,
-      "coverage": "HTML/job structured data where publicly available",
-      "error": ""
-    },
-    {
-      "company": "Stakelogic",
-      "type": "career-page",
-      "ok": true,
-      "matches": 0,
-      "coverage": "HTML/job structured data where publicly available",
-      "error": ""
-    },
-    {
-      "company": "Blueprint Gaming",
       "type": "career-page",
       "ok": true,
       "matches": 0,
@@ -163,7 +139,15 @@
       "error": ""
     },
     {
-      "company": "Wazdan",
+      "company": "Blueprint Gaming",
+      "type": "career-page",
+      "ok": true,
+      "matches": 0,
+      "coverage": "HTML/job structured data where publicly available",
+      "error": ""
+    },
+    {
+      "company": "ELK Studios",
       "type": "career-page",
       "ok": true,
       "matches": 0,
@@ -179,10 +163,42 @@
       "error": ""
     },
     {
-      "company": "CLAWBUSTER",
+      "company": "Wazdan",
       "type": "career-page",
       "ok": true,
       "matches": 0,
+      "coverage": "HTML/job structured data where publicly available",
+      "error": ""
+    },
+    {
+      "company": "Quickspin",
+      "type": "career-page",
+      "ok": true,
+      "matches": 0,
+      "coverage": "HTML/job structured data where publicly available",
+      "error": ""
+    },
+    {
+      "company": "Gamdom",
+      "type": "career-page",
+      "ok": true,
+      "matches": 1,
+      "coverage": "HTML/job structured data where publicly available",
+      "error": ""
+    },
+    {
+      "company": "Stakelogic",
+      "type": "career-page",
+      "ok": true,
+      "matches": 0,
+      "coverage": "HTML/job structured data where publicly available",
+      "error": ""
+    },
+    {
+      "company": "ARRISE",
+      "type": "career-page",
+      "ok": true,
+      "matches": 1,
       "coverage": "HTML/job structured data where publicly available",
       "error": ""
     },
@@ -195,7 +211,7 @@
       "error": ""
     },
     {
-      "company": "Yggdrasil",
+      "company": "CLAWBUSTER",
       "type": "career-page",
       "ok": true,
       "matches": 0,
@@ -203,7 +219,7 @@
       "error": ""
     },
     {
-      "company": "Kaizen Gaming",
+      "company": "LeoVegas",
       "type": "career-page",
       "ok": true,
       "matches": 0,
@@ -219,23 +235,7 @@
       "error": ""
     },
     {
-      "company": "ARRISE",
-      "type": "career-page",
-      "ok": true,
-      "matches": 2,
-      "coverage": "HTML/job structured data where publicly available",
-      "error": ""
-    },
-    {
-      "company": "Gamdom",
-      "type": "career-page",
-      "ok": true,
-      "matches": 1,
-      "coverage": "HTML/job structured data where publicly available",
-      "error": ""
-    },
-    {
-      "company": "LeoVegas",
+      "company": "Kaizen Gaming",
       "type": "career-page",
       "ok": true,
       "matches": 0,
@@ -275,16 +275,16 @@
   "linkedin_discovery": "Best-effort RSS search index; not direct LinkedIn access or vacancy verification",
   "jobs": [
     {
-      "id": "careers-9e8a36460d51c1e6",
+      "id": "careers-3772669a2c903c5a",
       "company": "ARRISE",
-      "title": "Product Senior Product Manager Malta Remote English Malta Remote",
+      "title": "New Product Project Manager Pune, India On-site English Pune, India On-site",
       "category": "production",
       "location": "Location not specified",
       "mode": "unknown",
       "region": "unclear",
       "eligibility": "Location and Romania eligibility not verified; open employer page and confirm.",
       "fit": "Unrated",
-      "url": "https://arrise.com/job/job-senior-product-manager-7808/",
+      "url": "https://arrise.com/job/job-project-manager-7840/",
       "notes": "Found on public careers page; title/link extracted automatically. Posting and eligibility NOT independently verified.",
       "checked": "2026-12-16",
       "verified": false,
@@ -294,31 +294,8 @@
       "datePosted": "",
       "status": "not-started",
       "saved": false,
-      "firstSeen": "2026-12-11",
-      "added": "2026-12-11"
-    },
-    {
-      "id": "careers-0f69f126e3a2fb0d",
-      "company": "ARRISE",
-      "title": "Product Game Designer United States Remote English United States Remote",
-      "category": "production",
-      "location": "Location not specified",
-      "mode": "unknown",
-      "region": "unclear",
-      "eligibility": "Location and Romania eligibility not verified; open employer page and confirm.",
-      "fit": "Unrated",
-      "url": "https://arrise.com/job/job-game-designer-7760/",
-      "notes": "Found on public careers page; title/link extracted automatically. Posting and eligibility NOT independently verified.",
-      "checked": "2026-12-16",
-      "verified": false,
-      "liveFeed": true,
-      "sourceKind": "careers-discovery",
-      "source": "company-careers",
-      "datePosted": "",
-      "status": "not-started",
-      "saved": false,
-      "firstSeen": "2026-12-10",
-      "added": "2026-12-10"
+      "firstSeen": "2026-12-16",
+      "added": "2026-12-16"
     },
     {
       "id": "careers-7a01b662081451a0",
