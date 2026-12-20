@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-19T12:10:40+00:00",
+  "checked_at": "2026-12-20T12:19:42+00:00",
   "timezone": "Europe/Bucharest",
   "sources": [
     {
@@ -43,14 +43,6 @@
       "error": "Page inaccessible or unsupported"
     },
     {
-      "company": "Relax Gaming",
-      "type": "career-page",
-      "ok": true,
-      "matches": 1,
-      "coverage": "HTML/job structured data where publicly available",
-      "error": ""
-    },
-    {
       "company": "Hacksaw Gaming",
       "type": "career-page",
       "ok": true,
@@ -60,14 +52,6 @@
     },
     {
       "company": "Push Gaming",
-      "type": "career-page",
-      "ok": true,
-      "matches": 0,
-      "coverage": "HTML/job structured data where publicly available",
-      "error": ""
-    },
-    {
-      "company": "RubyPlay",
       "type": "career-page",
       "ok": true,
       "matches": 0,
@@ -87,6 +71,22 @@
       "type": "career-page",
       "ok": true,
       "matches": 0,
+      "coverage": "HTML/job structured data where publicly available",
+      "error": ""
+    },
+    {
+      "company": "RubyPlay",
+      "type": "career-page",
+      "ok": true,
+      "matches": 0,
+      "coverage": "HTML/job structured data where publicly available",
+      "error": ""
+    },
+    {
+      "company": "Relax Gaming",
+      "type": "career-page",
+      "ok": true,
+      "matches": 1,
       "coverage": "HTML/job structured data where publicly available",
       "error": ""
     },
@@ -115,7 +115,7 @@
       "error": ""
     },
     {
-      "company": "Stakelogic",
+      "company": "Yggdrasil",
       "type": "career-page",
       "ok": true,
       "matches": 0,
@@ -123,7 +123,15 @@
       "error": ""
     },
     {
-      "company": "Blueprint Gaming",
+      "company": "ELK Studios",
+      "type": "career-page",
+      "ok": false,
+      "matches": 0,
+      "coverage": "HTML/job structured data where publicly available",
+      "error": "Page inaccessible or unsupported"
+    },
+    {
+      "company": "Stakelogic",
       "type": "career-page",
       "ok": true,
       "matches": 0,
@@ -139,15 +147,7 @@
       "error": ""
     },
     {
-      "company": "ELK Studios",
-      "type": "career-page",
-      "ok": true,
-      "matches": 0,
-      "coverage": "HTML/job structured data where publicly available",
-      "error": ""
-    },
-    {
-      "company": "Quickspin",
+      "company": "Blueprint Gaming",
       "type": "career-page",
       "ok": true,
       "matches": 0,
@@ -163,7 +163,15 @@
       "error": ""
     },
     {
-      "company": "CLAWBUSTER",
+      "company": "EveryMatrix",
+      "type": "career-page",
+      "ok": true,
+      "matches": 0,
+      "coverage": "HTML/job structured data where publicly available",
+      "error": ""
+    },
+    {
+      "company": "Quickspin",
       "type": "career-page",
       "ok": true,
       "matches": 0,
@@ -179,23 +187,7 @@
       "error": ""
     },
     {
-      "company": "Gamdom",
-      "type": "career-page",
-      "ok": true,
-      "matches": 0,
-      "coverage": "HTML/job structured data where publicly available",
-      "error": ""
-    },
-    {
-      "company": "LeoVegas",
-      "type": "career-page",
-      "ok": true,
-      "matches": 0,
-      "coverage": "HTML/job structured data where publicly available",
-      "error": ""
-    },
-    {
-      "company": "EveryMatrix",
+      "company": "CLAWBUSTER",
       "type": "career-page",
       "ok": true,
       "matches": 0,
@@ -211,18 +203,26 @@
       "error": ""
     },
     {
-      "company": "Kendoo",
+      "company": "LeoVegas",
       "type": "career-page",
       "ok": true,
-      "matches": 1,
+      "matches": 0,
       "coverage": "HTML/job structured data where publicly available",
       "error": ""
     },
     {
-      "company": "Yggdrasil",
+      "company": "Gamdom",
       "type": "career-page",
       "ok": true,
       "matches": 0,
+      "coverage": "HTML/job structured data where publicly available",
+      "error": ""
+    },
+    {
+      "company": "Kendoo",
+      "type": "career-page",
+      "ok": true,
+      "matches": 1,
       "coverage": "HTML/job structured data where publicly available",
       "error": ""
     },
@@ -286,7 +286,7 @@
       "fit": "Unrated",
       "url": "https://arrise.com/job/job-strategic-live-casino-manager-7873/",
       "notes": "Found on public careers page; title/link extracted automatically. Posting and eligibility NOT independently verified.",
-      "checked": "2026-12-19",
+      "checked": "2026-12-20",
       "verified": false,
       "liveFeed": true,
       "sourceKind": "careers-discovery",
@@ -309,7 +309,7 @@
       "fit": "Unrated",
       "url": "https://arrise.com/job/job-senior-product-owner-commercial-tools-6080/",
       "notes": "Found on public careers page; title/link extracted automatically. Posting and eligibility NOT independently verified.",
-      "checked": "2026-12-19",
+      "checked": "2026-12-20",
       "verified": false,
       "liveFeed": true,
       "sourceKind": "careers-discovery",
@@ -332,7 +332,7 @@
       "fit": "Unrated",
       "url": "https://arrise.com/job/job-senior-product-owner-risk-tools-and-applications-7728/",
       "notes": "Found on public careers page; title/link extracted automatically. Posting and eligibility NOT independently verified.",
-      "checked": "2026-12-19",
+      "checked": "2026-12-20",
       "verified": false,
       "liveFeed": true,
       "sourceKind": "careers-discovery",
@@ -355,7 +355,7 @@
       "fit": "Unrated",
       "url": "https://arrise.com/job/job-project-manager-7840/",
       "notes": "Found on public careers page; title/link extracted automatically. Posting and eligibility NOT independently verified.",
-      "checked": "2026-12-19",
+      "checked": "2026-12-20",
       "verified": false,
       "liveFeed": true,
       "sourceKind": "careers-discovery",
@@ -378,7 +378,7 @@
       "fit": "Unrated",
       "url": "https://careers.relax-gaming.com/jobs/6871132-senior-game-product-owner",
       "notes": "Found on public careers page; title/link extracted automatically. Posting and eligibility NOT independently verified.",
-      "checked": "2026-12-19",
+      "checked": "2026-12-20",
       "verified": false,
       "liveFeed": true,
       "sourceKind": "careers-discovery",
@@ -401,7 +401,7 @@
       "fit": "Relevant",
       "url": "https://jobs.smartrecruiters.com/Playtech/744000131420459",
       "notes": "Automatic discovery from published employer job board. Check full requirements and country eligibility.",
-      "checked": "2026-12-19",
+      "checked": "2026-12-20",
       "verified": false,
       "liveFeed": true,
       "sourceKind": "automatic",
@@ -424,7 +424,7 @@
       "fit": "Relevant",
       "url": "https://jobs.smartrecruiters.com/Playtech/744000127391480",
       "notes": "Automatic discovery from published employer job board. Check full requirements and country eligibility.",
-      "checked": "2026-12-19",
+      "checked": "2026-12-20",
       "verified": false,
       "liveFeed": true,
       "sourceKind": "automatic",
@@ -447,7 +447,7 @@
       "fit": "Relevant",
       "url": "https://jobs.smartrecruiters.com/Playtech/744000142580249",
       "notes": "Automatic discovery from published employer job board. Check full requirements and country eligibility.",
-      "checked": "2026-12-19",
+      "checked": "2026-12-20",
       "verified": false,
       "liveFeed": true,
       "sourceKind": "automatic",
@@ -470,7 +470,7 @@
       "fit": "Strong",
       "url": "https://jobs.smartrecruiters.com/Playtech/744000159877049",
       "notes": "Automatic discovery from published employer job board. Check full requirements and country eligibility.",
-      "checked": "2026-12-19",
+      "checked": "2026-12-20",
       "verified": false,
       "liveFeed": true,
       "sourceKind": "automatic",
@@ -493,7 +493,7 @@
       "fit": "Unrated",
       "url": "https://kendoo.peopleforce.io/careers/v/247471-game-designer",
       "notes": "Found on public careers page; title/link extracted automatically. Posting and eligibility NOT independently verified.",
-      "checked": "2026-12-19",
+      "checked": "2026-12-20",
       "verified": false,
       "liveFeed": true,
       "sourceKind": "careers-discovery",
@@ -516,7 +516,7 @@
       "fit": "Relevant",
       "url": "https://jobs.smartrecruiters.com/Playtech/744000157480539",
       "notes": "Automatic discovery from published employer job board. Check full requirements and country eligibility.",
-      "checked": "2026-12-19",
+      "checked": "2026-12-20",
       "verified": false,
       "liveFeed": true,
       "sourceKind": "automatic",
@@ -539,7 +539,7 @@
       "fit": "Strong",
       "url": "https://jobs.smartrecruiters.com/Playtech/744000155730880",
       "notes": "Automatic discovery from published employer job board. Check full requirements and country eligibility.",
-      "checked": "2026-12-19",
+      "checked": "2026-12-20",
       "verified": false,
       "liveFeed": true,
       "sourceKind": "automatic",
@@ -562,7 +562,7 @@
       "fit": "Relevant",
       "url": "https://jobs.lever.co/oddin/49238ee3-04ab-4f8c-bb8d-59d4edb18a45",
       "notes": "Automatic discovery from published employer job board. Check full requirements and country eligibility.",
-      "checked": "2026-12-19",
+      "checked": "2026-12-20",
       "verified": false,
       "liveFeed": true,
       "sourceKind": "automatic",
