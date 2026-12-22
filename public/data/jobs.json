@@ -1,5 +1,5 @@
 {
-  "checked_at": "2026-12-21T15:25:27+00:00",
+  "checked_at": "2026-12-22T14:03:08+00:00",
   "timezone": "Europe/Bucharest",
   "sources": [
     {
@@ -18,7 +18,7 @@
       "company": "Playtech",
       "type": "smartrecruiters",
       "ok": true,
-      "matches": 6
+      "matches": 5
     },
     {
       "company": "Enjoy Gaming",
@@ -51,14 +51,6 @@
       "error": ""
     },
     {
-      "company": "Relax Gaming",
-      "type": "career-page",
-      "ok": true,
-      "matches": 1,
-      "coverage": "HTML/job structured data where publicly available",
-      "error": ""
-    },
-    {
       "company": "Push Gaming",
       "type": "career-page",
       "ok": true,
@@ -83,6 +75,14 @@
       "error": ""
     },
     {
+      "company": "Relax Gaming",
+      "type": "career-page",
+      "ok": true,
+      "matches": 1,
+      "coverage": "HTML/job structured data where publicly available",
+      "error": ""
+    },
+    {
       "company": "Bragg Gaming",
       "type": "career-page",
       "ok": true,
@@ -99,7 +99,7 @@
       "error": ""
     },
     {
-      "company": "Thunderkick",
+      "company": "Play'n GO",
       "type": "career-page",
       "ok": true,
       "matches": 0,
@@ -107,7 +107,7 @@
       "error": ""
     },
     {
-      "company": "Play'n GO",
+      "company": "Thunderkick",
       "type": "career-page",
       "ok": true,
       "matches": 0,
@@ -155,7 +155,7 @@
       "error": ""
     },
     {
-      "company": "Entain",
+      "company": "EveryMatrix",
       "type": "career-page",
       "ok": true,
       "matches": 0,
@@ -163,7 +163,7 @@
       "error": ""
     },
     {
-      "company": "CLAWBUSTER",
+      "company": "Entain",
       "type": "career-page",
       "ok": true,
       "matches": 0,
@@ -179,7 +179,7 @@
       "error": ""
     },
     {
-      "company": "EveryMatrix",
+      "company": "CLAWBUSTER",
       "type": "career-page",
       "ok": true,
       "matches": 0,
@@ -187,7 +187,7 @@
       "error": ""
     },
     {
-      "company": "LeoVegas",
+      "company": "Gamdom",
       "type": "career-page",
       "ok": true,
       "matches": 0,
@@ -211,7 +211,7 @@
       "error": ""
     },
     {
-      "company": "Gamdom",
+      "company": "LeoVegas",
       "type": "career-page",
       "ok": true,
       "matches": 0,
@@ -229,10 +229,10 @@
     {
       "company": "Yggdrasil",
       "type": "career-page",
-      "ok": true,
+      "ok": false,
       "matches": 0,
       "coverage": "HTML/job structured data where publicly available",
-      "error": ""
+      "error": "Page inaccessible or unsupported"
     },
     {
       "company": "Games Global",
@@ -275,9 +275,32 @@
   "linkedin_discovery": "Best-effort RSS search index; not direct LinkedIn access or vacancy verification",
   "jobs": [
     {
+      "id": "careers-c756e60d4749ee19",
+      "company": "ARRISE",
+      "title": "New Product Audio-Visual Manager (Broadcast Engineer) Pune, India On-site English Pune, India On-site",
+      "category": "audio",
+      "location": "Location not specified",
+      "mode": "unknown",
+      "region": "unclear",
+      "eligibility": "Location and Romania eligibility not verified; open employer page and confirm.",
+      "fit": "Unrated",
+      "url": "https://arrise.com/job/job-audio-visual-manager-broadcast-engineer-7877/",
+      "notes": "Found on public careers page; title/link extracted automatically. Posting and eligibility NOT independently verified.",
+      "checked": "2026-12-22",
+      "verified": false,
+      "liveFeed": true,
+      "sourceKind": "careers-discovery",
+      "source": "company-careers",
+      "datePosted": "",
+      "status": "not-started",
+      "saved": false,
+      "firstSeen": "2026-12-22",
+      "added": "2026-12-22"
+    },
+    {
       "id": "careers-b422612747437ad9",
       "company": "ARRISE",
-      "title": "New Sales Strategic Live Casino Manager Sliema, Malta On-site English Sliema, Malta On-site",
+      "title": "Sales Strategic Live Casino Manager Sliema, Malta On-site English Sliema, Malta On-site",
       "category": "production",
       "location": "Location not specified",
       "mode": "unknown",
@@ -286,7 +309,7 @@
       "fit": "Unrated",
       "url": "https://arrise.com/job/job-strategic-live-casino-manager-7873/",
       "notes": "Found on public careers page; title/link extracted automatically. Posting and eligibility NOT independently verified.",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "verified": false,
       "liveFeed": true,
       "sourceKind": "careers-discovery",
@@ -309,30 +332,7 @@
       "fit": "Unrated",
       "url": "https://arrise.com/job/job-senior-product-owner-commercial-tools-6080/",
       "notes": "Found on public careers page; title/link extracted automatically. Posting and eligibility NOT independently verified.",
-      "checked": "2026-12-21",
-      "verified": false,
-      "liveFeed": true,
-      "sourceKind": "careers-discovery",
-      "source": "company-careers",
-      "datePosted": "",
-      "status": "not-started",
-      "saved": false,
-      "firstSeen": "2026-12-17",
-      "added": "2026-12-17"
-    },
-    {
-      "id": "careers-a479855090105620",
-      "company": "ARRISE",
-      "title": "Product Senior Product Owner (Risk Tools and Applications) Malta Remote English Malta Remote",
-      "category": "production",
-      "location": "Location not specified",
-      "mode": "unknown",
-      "region": "unclear",
-      "eligibility": "Location and Romania eligibility not verified; open employer page and confirm.",
-      "fit": "Unrated",
-      "url": "https://arrise.com/job/job-senior-product-owner-risk-tools-and-applications-7728/",
-      "notes": "Found on public careers page; title/link extracted automatically. Posting and eligibility NOT independently verified.",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "verified": false,
       "liveFeed": true,
       "sourceKind": "careers-discovery",
@@ -355,7 +355,7 @@
       "fit": "Unrated",
       "url": "https://arrise.com/job/job-project-manager-7840/",
       "notes": "Found on public careers page; title/link extracted automatically. Posting and eligibility NOT independently verified.",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "verified": false,
       "liveFeed": true,
       "sourceKind": "careers-discovery",
@@ -378,7 +378,7 @@
       "fit": "Unrated",
       "url": "https://careers.relax-gaming.com/jobs/6871132-senior-game-product-owner",
       "notes": "Found on public careers page; title/link extracted automatically. Posting and eligibility NOT independently verified.",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "verified": false,
       "liveFeed": true,
       "sourceKind": "careers-discovery",
@@ -401,7 +401,7 @@
       "fit": "Relevant",
       "url": "https://jobs.smartrecruiters.com/Playtech/744000131420459",
       "notes": "Automatic discovery from published employer job board. Check full requirements and country eligibility.",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "verified": false,
       "liveFeed": true,
       "sourceKind": "automatic",
@@ -424,7 +424,7 @@
       "fit": "Relevant",
       "url": "https://jobs.smartrecruiters.com/Playtech/744000127391480",
       "notes": "Automatic discovery from published employer job board. Check full requirements and country eligibility.",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "verified": false,
       "liveFeed": true,
       "sourceKind": "automatic",
@@ -447,7 +447,7 @@
       "fit": "Relevant",
       "url": "https://jobs.smartrecruiters.com/Playtech/744000142580249",
       "notes": "Automatic discovery from published employer job board. Check full requirements and country eligibility.",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "verified": false,
       "liveFeed": true,
       "sourceKind": "automatic",
@@ -457,29 +457,6 @@
       "saved": false,
       "added": "2026-11-12",
       "firstSeen": "2026-11-12"
-    },
-    {
-      "id": "feed-smartrecruiters-playtech-744000159877049",
-      "company": "Playtech",
-      "title": "Product Owner",
-      "category": "production",
-      "location": "Tartu, ee",
-      "mode": "unknown",
-      "region": "unclear",
-      "eligibility": "Remote or location conditions unclear; confirm eligibility to work from Romania.",
-      "fit": "Strong",
-      "url": "https://jobs.smartrecruiters.com/Playtech/744000159877049",
-      "notes": "Automatic discovery from published employer job board. Check full requirements and country eligibility.",
-      "checked": "2026-12-21",
-      "verified": false,
-      "liveFeed": true,
-      "sourceKind": "automatic",
-      "source": "smartrecruiters",
-      "datePosted": "2026-11-05",
-      "status": "not-started",
-      "saved": false,
-      "added": "2026-11-06",
-      "firstSeen": "2026-11-06"
     },
     {
       "id": "careers-a81eeab955aeac86",
@@ -493,7 +470,7 @@
       "fit": "Unrated",
       "url": "https://kendoo.peopleforce.io/careers/v/247471-game-designer",
       "notes": "Found on public careers page; title/link extracted automatically. Posting and eligibility NOT independently verified.",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "verified": false,
       "liveFeed": true,
       "sourceKind": "careers-discovery",
@@ -516,7 +493,7 @@
       "fit": "Relevant",
       "url": "https://jobs.smartrecruiters.com/Playtech/744000157480539",
       "notes": "Automatic discovery from published employer job board. Check full requirements and country eligibility.",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "verified": false,
       "liveFeed": true,
       "sourceKind": "automatic",
@@ -539,7 +516,7 @@
       "fit": "Strong",
       "url": "https://jobs.smartrecruiters.com/Playtech/744000155730880",
       "notes": "Automatic discovery from published employer job board. Check full requirements and country eligibility.",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "verified": false,
       "liveFeed": true,
       "sourceKind": "automatic",
@@ -562,7 +539,7 @@
       "fit": "Relevant",
       "url": "https://jobs.lever.co/oddin/49238ee3-04ab-4f8c-bb8d-59d4edb18a45",
       "notes": "Automatic discovery from published employer job board. Check full requirements and country eligibility.",
-      "checked": "2026-12-21",
+      "checked": "2026-12-22",
       "verified": false,
       "liveFeed": true,
       "sourceKind": "automatic",
